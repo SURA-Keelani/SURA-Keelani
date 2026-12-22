@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:7C3AED&height=220&section=header&text=Sura%20Keelani&fontSize=52&fontColor=FFFFFF&animation=fadeIn&desc=Data%20Science%20%26%20Artificial%20Intelligence&descAlignY=72" alt="Sura Keelani — Data Science and Artificial Intelligence" width="100%"/>
+<img src="https://raw.githubusercontent.com/SURA-Keelani/SURA-Keelani/main/assets/profile-banner.svg" alt="Sura Keelani — Data Science and Artificial Intelligence" width="100%"/>
 
 ### Turning data into intelligence.
 
@@ -58,6 +58,6 @@ I'm a Data Science & Artificial Intelligence graduate from Yarmouk University, J
 
 *Learn continuously. Build thoughtfully. Create with purpose.*
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,100:0D1117&height=100&section=footer" alt="" width="100%"/>
+
 
 </div>
